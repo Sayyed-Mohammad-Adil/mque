@@ -1,0 +1,54 @@
+{
+  "name": "msqe",
+  "version": "1.0.3",
+  "description": "MSQE (Message Queue Events) – A lightweight, real-time message queue and pub/sub system built with WebSocket and Node.js.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "author": "Sayyed Mohammad Adil",
+  "license": "MIT",
+  "keywords": [
+    "msqe",
+    "websocket",
+    "message-queue",
+    "pubsub",
+    "event-stream",
+    "queue",
+    "cluster",
+    "typescript",
+    "nodejs",
+    "ws",
+    "distributed-system",
+    "event-bus",
+    "http",
+    "fs",
+    "path",
+    "uuid",
+    "events",
+    "express",
+    "events"
+  ],
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "msqe": "^1.0.0",
+    "uuid": "^13.0.0",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.5.2",
+    "@types/ws": "^8.18.1",
+    "@typescript-eslint/eslint-plugin": "^8.44.1",
+    "@typescript-eslint/parser": "^8.44.1",
+    "eslint": "^9.36.0",
+    "typescript": "^5.9.2"
+  }
+}
